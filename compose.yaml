@@ -15,6 +15,8 @@ services:
         condition: service_healthy
     environment:
       PORT: 3002
+      # Lets the inspector accept connections through the published port; the port mapping keeps it on the host loopback only
+      INSPECT_HOST: 0.0.0.0
       NODE_ENV: development
       MONGO_URI: mongodb://mongodb:27017/
     volumes:

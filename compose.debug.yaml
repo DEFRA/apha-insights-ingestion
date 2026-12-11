@@ -3,4 +3,4 @@ services:
     command: npm run dev:debug
     ports:
       - '3002:3002'
-      - '9231:9229'
+      - '127.0.0.1:9231:9229'

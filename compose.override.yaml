@@ -4,7 +4,7 @@ services:
   apha-insights-ingestion:
     ports:
       - '3002:3002'
-      - '9231:9229'
+      - '127.0.0.1:9231:9229'
 
   floci:
     ports:
